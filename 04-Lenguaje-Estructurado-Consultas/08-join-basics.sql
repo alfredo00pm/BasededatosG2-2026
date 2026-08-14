@@ -4,8 +4,7 @@ PERMITEN COMBINAR FILAS DE DOS O MÁS TABLAS BASÁNDONOS EN UNA CONDICIÓN RELAC
      */
 
 
- USE NORTHWND
-
+ USE NO
 SELECT
 ProductID AS [numero_producto],
 ProductName[nombre_producto],
